@@ -5,6 +5,9 @@ import "dotenv/config";
 import { GoogleGenAI } from "@google/genai";
 
 const app = express();
+app.get("/", (req, res) => {
+  res.json({ message: "DealsToday API is running!" });
+});
 const PORT = 3001;
 
 app.use(cors());
